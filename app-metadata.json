@@ -1,8 +1,8 @@
 {
   "name": "Ech0",
   "source": "https://ech0.app/",
-  "docker_image": "sn0wl1n/ech0:v5.9.9",
-  "version": "v5.9.9",
+  "docker_image": "sn0wl1n/ech0:v6.0.0",
+  "version": "v6.0.0",
   "repository": "https://github.com/waskevin/tnas-app-ech0",
   "architectures": [
     "linux/amd64",
