@@ -4,3 +4,8 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      JWT_SECRET: ${JWT_SECRET:-change-this-secret}
+    ports:
+      - "10015:6277"
+    volumes:
+      - ./data:/app/data
