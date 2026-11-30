@@ -1,10 +1,10 @@
 # Ech0 for TerraMaster TOS
 
-TOS 应用仓库说明：Ech0 的容器化部署与应用中心打包准备。
+Ech0  是面向 TerraMaster TOS 的应用说明与部署文档。
 
 ## 应用简介
 
-Ech0 是一个可在自有 NAS 上运行的容器应用。
+Ech0 是一个轻量级自托管个人微博客/时间线平台，支持 Markdown、媒体、评论、RSS 和 SQLite 数据。
 
 - 上游项目：https://ech0.app/
 - Docker 镜像：sn0wl1n/ech0:v6.0.0
@@ -25,7 +25,7 @@ Ech0 是一个可在自有 NAS 上运行的容器应用。
 docker run -d --name ech0 --restart unless-stopped -e TZ=Asia/Shanghai sn0wl1n/ech0:v6.0.0
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+官方 Docker 示例使用容器端口 6277、`JWT_SECRET` 和 `/app/data` 持久化目录；本 TOS 包映射宿主端口 10015，并持久化 SQLite 数据和媒体。
 
 ## 配置与数据
 
@@ -39,7 +39,6 @@ docker run -d --name ech0 --restart unless-stopped -e TZ=Asia/Shanghai sn0wl1n/e
 - 版本：固定版本标签，变更时更新说明。
 - 权限：默认不使用 privileged 和 host network。
 - 许可证：以 Ech0 上游项目许可证为准。
-- 本仓库仅包含 TerraMaster 应用说明与打包准备文件，不代表已提交 TerraMaster 审核。
 
 ## 相关链接
 
